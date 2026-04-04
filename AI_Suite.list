@@ -17,7 +17,7 @@ DOMAIN,o33249.ingest.sentry.io
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claudeusercontent.com
-
+DOMAIN-SUFFIX,siftscience.com
 # > Google AI Studio
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,aistudio.google.com
