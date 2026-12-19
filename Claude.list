@@ -1,0 +1,15 @@
+# Claude only. In Loon this list goes to the Claude policy group (Taiwan home broadband).
+# Keep it above AI_Suite.list and dler AI Suite.list in [Remote Rule].
+
+# > Claude
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de
+
+# > Claude 补充 (feature flags / anti-fraud)
+DOMAIN-SUFFIX,statsig.com
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,siftscience.com

@@ -1,7 +1,4 @@
-// ===== Claude 补充 =====
-DOMAIN-SUFFIX,statsig.com
-DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
+# Non-Claude AI. Claude domains live in Claude.list.
 
 # > ChatGPT
 DOMAIN-SUFFIX,ai.com
@@ -17,10 +14,3 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,cdn.oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN,o33249.ingest.sentry.io
-
-# > Claude
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,siftscience.com
-
