@@ -15,7 +15,16 @@ DOMAIN-SUFFIX,cdn.oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN,o33249.ingest.sentry.io
 
-# > Gemini web API (gemini.google.com itself is in dler AI Suite.list)
-# Keyword so every geminiweb-pa.clientsN.google.com / googleapis.com host matches.
+# > Gemini (all of it goes to AI Suite; do not rely on dler AI Suite.list)
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,gemini.google
+DOMAIN-SUFFIX,gemini.app.google
+DOMAIN-SUFFIX,gemini.gstatic.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+DOMAIN-SUFFIX,geller-pa.googleapis.com
+DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
+# Web backend APIs; keyword so any clientsN.google.com / googleapis.com form matches.
 DOMAIN-KEYWORD,geminiweb-pa
 DOMAIN-KEYWORD,appsgenaiserver-pa
