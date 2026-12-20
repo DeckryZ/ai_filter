@@ -14,3 +14,8 @@ DOMAIN,production-openaicom-storage.azureedge.net
 DOMAIN-SUFFIX,cdn.oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN,o33249.ingest.sentry.io
+
+# > Gemini web API (gemini.google.com itself is in dler AI Suite.list)
+# Keyword so every geminiweb-pa.clientsN.google.com / googleapis.com host matches.
+DOMAIN-KEYWORD,geminiweb-pa
+DOMAIN-KEYWORD,appsgenaiserver-pa
